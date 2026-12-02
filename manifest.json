@@ -1,0 +1,19 @@
+{
+  "name": "Divine Cafe \u2014 Staff & Admin App",
+  "short_name": "Divine POS",
+  "description": "Real-time waiter order queue, live menu manager, and GST thermal billing for Divine Cafe.",
+  "start_url": "./?role=staff",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FCF9F2",
+  "theme_color": "#241B13",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/924/924514.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
